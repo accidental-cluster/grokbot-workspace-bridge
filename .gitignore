@@ -1,0 +1,12 @@
+relay_state.json
+relay_state.json.tmp
+relay.log
+relay.log.*
+.relay_secret
+.token
+relay.config.json
+config/relay.config.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "webhook_url": "https://your-grokbot-routine-webhook.example/trigger",
+  "agent": "grokbot",
+  "hosts": [
+    "127.0.0.1"
+  ],
+  "port": 8765,
+  "catchup_sec": 60,
+  "cooldown_sec": 15,
+  "debounce_ms": 2500,
+  "max_hops": 3,
+  "hop_window_sec": 180
+}
